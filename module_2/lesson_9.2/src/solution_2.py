@@ -1,5 +1,5 @@
-def convert_to_hex(RGB: tuple[int, int, int]) -> str:
-    return f'{RGB[0]:02X}{RGB[1]:02X}{RGB[2]:02X}'
+def convert_to_hex(rgb: tuple[int, int, int]) -> str:
+    return f'{rgb[0]:02X}{rgb[1]:02X}{rgb[2]:02X}'
 
 while True:
     color_rgb: tuple[int, int, int] = tuple(int(i) for i in input('RGB: ').split(",") if i.strip().isdigit())
