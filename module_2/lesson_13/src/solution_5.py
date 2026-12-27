@@ -18,4 +18,4 @@ def access_client_data() -> str:
 
 
 print(access_client_data('Роман', 'correctpassword'))
-print(access_client_data('Олег', 'incorrectpassword'))
+print(access_client_data('Олег', 'wrongpassword'))
