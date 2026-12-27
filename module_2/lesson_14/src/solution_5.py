@@ -10,7 +10,7 @@ def categorize_goods(goods: list[tuple[str, str]]) -> dict[str, int]:
 
 goods_list: list[tuple[str, str]] = [('Рубашка', 'Одежда'), ('Кружка', 'Посуда')]
 print(categorize_goods(goods_list))
-goods_list: list[tuple[str, str]] = [('Рубашка', 'Одежда'), ('Штаны', 'Одежда'), ('Кружка', 'Посуда')]
+goods_list = [('Рубашка', 'Одежда'), ('Штаны', 'Одежда'), ('Кружка', 'Посуда')]
 print(categorize_goods(goods_list))
-goods_list: list[tuple[str, str]] = [('Ручка', 'Канцелярия'), ('Тетрадь', 'Канцелярия'), ('Кружка', 'Посуда'), ('Стул', 'Мебель')]
+goods_list = [('Ручка', 'Канцелярия'), ('Тетрадь', 'Канцелярия'), ('Кружка', 'Посуда'), ('Стул', 'Мебель')]
 print(categorize_goods(goods_list))
